@@ -13,3 +13,5 @@ checkouts/
 artifacts/
 runs/
 raw/
+data/
+tmp/
