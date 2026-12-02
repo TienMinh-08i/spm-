@@ -15,6 +15,7 @@ mutation = ["mutmut==2.5.1"]
 [project.scripts]
 specmind-eval = "specmind_eval.cli:main"
 specmind-prep = "specmind_prep.cli:main"
+program-slicing = "program_slicing.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
